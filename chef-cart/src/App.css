@@ -1,0 +1,271 @@
+/* src/App.css */
+
+body {
+  padding-bottom: 50px;
+}
+
+.dish-list {
+  padding-bottom: 100px; /* adjust based on your bottom bar height */
+}
+
+.app-container {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #fff;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.tabs {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 10px;
+}
+
+.tab {
+  background: none;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  color: #666;
+}
+
+.tab-active {
+  background: none;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  color: #ff6600;
+  font-weight: bold;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filter {
+  padding: 5px 10px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.filter-active {
+  padding: 5px 10px;
+  border: 1px solid #ff6600;
+  background-color: #ff6600;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.category-heading {
+  font-size: 18px;
+  margin: 10px 0;
+  color: #333;
+}
+
+.dish-card {
+  display: flex;
+  align-items: center;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.dish-image {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-right: 10px;
+}
+
+.dish-info {
+  flex: 1;
+}
+
+.dish-name {
+  font-size: 16px;
+  margin: 0;
+  display: flex;
+  align-items: center;
+}
+
+.veg-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: green;
+  margin-left: 5px;
+}
+
+.nonveg-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: red;
+  margin-left: 5px;
+}
+
+.dish-description {
+  font-size: 12px;
+  color: #666;
+  margin: 5px 0;
+}
+
+.read-more {
+  color: #ff6600;
+  cursor: pointer;
+}
+
+.ingredient-link {
+  color: #ff6600;
+  text-decoration: none;
+  font-size: 12px;
+  margin-right: 10px;
+}
+
+.add-btn {
+  background-color: #00cc00;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.remove-btn {
+  background-color: #ff0000;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #fff; /* white background */
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 -2px 6px rgba(0,0,0,0.1); /* slight shadow */
+  z-index: 1000; /* stays above other content */
+}
+
+.summary {
+  text-align: center;
+  margin: 20px 0;
+  font-weight: bold;
+}
+
+
+.continue-btn {
+  width: 90%;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Ingredient Detail Styles */
+.ingredient-detail-container {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #ffffff;
+}
+
+.detail-image {
+  width: 50%;
+  height: 50%;
+  border-radius: 8px;
+}
+
+.detail-name {
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.detail-description {
+  font-size: 14px;
+  color: #666;
+}
+
+.ingredient-list {
+  list-style: none;
+  padding: 0;
+}
+
+.ingredient-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.ingredient-list li:last-child {
+  border-bottom: none;
+}
+
+/* Responsive Design */
+@media (min-width: 768px) {
+  .app-container,
+  .ingredient-detail-container {
+    max-width: 800px;
+  }
+
+  .dish-card {
+    max-width: 600px;
+    margin: 0 auto 10px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .app-container,
+  .ingredient-detail-container {
+    max-width: 900px;
+  }
+
+  .dish-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+  }
+
+  .dish-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .dish-image {
+    width: 100%;
+    height: 200px;
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+}
